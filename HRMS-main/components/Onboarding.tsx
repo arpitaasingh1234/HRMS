@@ -130,7 +130,7 @@ export const Onboarding: React.FC<OnboardingProps> = ({ onComplete, onBack, them
             )}
 
             <div className="space-y-1.5">
-              <label className="text-[10px] font-black text-zinc-400 dark:text-zinc-500 uppercase tracking-widest ml-1">Admin Name</label>
+              <label className="text-[10px] font-black text-zinc-400 dark:text-zinc-500 uppercase tracking-widest ml-1">Arpita Singh</label>
               <input
                 type="text"
                 className="w-full px-5 py-4 border-2 border-zinc-100 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-white rounded-[1.25rem] focus:border-zinc-900 dark:focus:border-white outline-none transition-all disabled:opacity-50 font-semibold placeholder:text-zinc-300 dark:placeholder:text-zinc-700"
@@ -142,7 +142,7 @@ export const Onboarding: React.FC<OnboardingProps> = ({ onComplete, onBack, them
             </div>
 
             <div className="space-y-1.5">
-              <label className="text-[10px] font-black text-zinc-400 dark:text-zinc-500 uppercase tracking-widest ml-1">Organization</label>
+              <label className="text-[10px] font-black text-zinc-400 dark:text-zinc-500 uppercase tracking-widest ml-1">KR Mangalam University</label>
               <input
                 type="text"
                 className="w-full px-5 py-4 border-2 border-zinc-100 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-white rounded-[1.25rem] focus:border-zinc-900 dark:focus:border-white outline-none transition-all disabled:opacity-50 font-semibold placeholder:text-zinc-300 dark:placeholder:text-zinc-700"
@@ -154,7 +154,7 @@ export const Onboarding: React.FC<OnboardingProps> = ({ onComplete, onBack, them
             </div>
 
             <div className="space-y-1.5">
-              <label className="text-[10px] font-black text-zinc-400 dark:text-zinc-500 uppercase tracking-widest ml-1">HR Workspace ID</label>
+              <label className="text-[10px] font-black text-zinc-400 dark:text-zinc-500 uppercase tracking-widest ml-1">2201010155</label>
               <input
                 type="text"
                 className="w-full px-5 py-4 border-2 border-zinc-100 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-white rounded-[1.25rem] focus:border-zinc-900 dark:focus:border-white outline-none transition-all disabled:opacity-50 font-mono font-bold placeholder:text-zinc-300 dark:placeholder:text-zinc-700"
